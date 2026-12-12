@@ -72,7 +72,7 @@ weclapp is a German cloud ERP / CRM / commerce platform for small and mid-sized 
 
 Everything profiled for weclapp is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/weclapp/](https://apis.io/providers/weclapp/)** — or go straight to one of the APIs or properties below.
 
-### APIs (7)
+### APIs (166)
 
 - [weclapp Article API](https://apis.io/apis/weclapp/weclapp-article-api/) — Articles / products in the catalog.
 - [weclapp Customer API](https://apis.io/apis/weclapp/weclapp-customer-api/) — Customer master data (a party in the customer role).
@@ -81,16 +81,211 @@ Everything profiled for weclapp is published on APIs.io rather than in this repo
 - [weclapp Sales Invoice API](https://apis.io/apis/weclapp/weclapp-sales-invoice-api/) — Sales invoices.
 - [weclapp Sales Order API](https://apis.io/apis/weclapp/weclapp-sales-order-api/) — Sales orders.
 - [weclapp Shipment API](https://apis.io/apis/weclapp/weclapp-shipment-api/) — Outbound shipments / deliveries.
+- [weclapp Absence Type API](https://apis.io/apis/weclapp/weclapp-absencetype-api/) — The absenceType API from weclapp, for absencetype.
+- [weclapp Accounting Transaction API](https://apis.io/apis/weclapp/weclapp-accountingtransaction-api/) — The accountingTransaction API from weclapp, for accountingtransaction.
+- [weclapp Approval API](https://apis.io/apis/weclapp/weclapp-approval-api/) — The approval API from weclapp, for approval.
+- [weclapp Approval Group API](https://apis.io/apis/weclapp/weclapp-approvalgroup-api/) — The approvalGroup API from weclapp, for approvalgroup.
+- [weclapp Approval Rule API](https://apis.io/apis/weclapp/weclapp-approvalrule-api/) — The approvalRule API from weclapp, for approvalrule.
+- [weclapp Archived Email API](https://apis.io/apis/weclapp/weclapp-archivedemail-api/) — The archivedEmail API from weclapp, for archivedemail.
+- [weclapp Article Accounting Code API](https://apis.io/apis/weclapp/weclapp-articleaccountingcode-api/) — The articleAccountingCode API from weclapp, for articleaccountingcode.
+- [weclapp Article Category API](https://apis.io/apis/weclapp/weclapp-articlecategory-api/) — The articleCategory API from weclapp, for articlecategory.
+- [weclapp Article Category Classification API](https://apis.io/apis/weclapp/weclapp-articlecategoryclassification-api/) — The articleCategoryClassification API from weclapp, for articlecategoryclassification.
+- [weclapp Article Item Group API](https://apis.io/apis/weclapp/weclapp-articleitemgroup-api/) — The articleItemGroup API from weclapp, for articleitemgroup.
+- [weclapp Article Price API](https://apis.io/apis/weclapp/weclapp-articleprice-api/) — The articlePrice API from weclapp, for articleprice.
+- [weclapp Article Rating API](https://apis.io/apis/weclapp/weclapp-articlerating-api/) — The articleRating API from weclapp, for articlerating.
+- [weclapp Article Status API](https://apis.io/apis/weclapp/weclapp-articlestatus-api/) — The articleStatus API from weclapp, for articlestatus.
+- [weclapp Article Supply Source API](https://apis.io/apis/weclapp/weclapp-articlesupplysource-api/) — The articleSupplySource API from weclapp, for articlesupplysource.
+- [weclapp Attendance API](https://apis.io/apis/weclapp/weclapp-attendance-api/) — The attendance API from weclapp, for attendance.
+- [weclapp Bank Account API](https://apis.io/apis/weclapp/weclapp-bankaccount-api/) — The bankAccount API from weclapp, for bankaccount.
+- [weclapp Bank Transaction API](https://apis.io/apis/weclapp/weclapp-banktransaction-api/) — The bankTransaction API from weclapp, for banktransaction.
+- [weclapp Batch Number API](https://apis.io/apis/weclapp/weclapp-batchnumber-api/) — The batchNumber API from weclapp, for batchnumber.
+- [weclapp Blanket Purchase Order API](https://apis.io/apis/weclapp/weclapp-blanketpurchaseorder-api/) — The blanketPurchaseOrder API from weclapp, for blanketpurchaseorder.
+- [weclapp Blanket Sales Order API](https://apis.io/apis/weclapp/weclapp-blanketsalesorder-api/) — The blanketSalesOrder API from weclapp, for blanketsalesorder.
+- [weclapp Business Holidays API](https://apis.io/apis/weclapp/weclapp-businessholidays-api/) — The businessHolidays API from weclapp, for businessholidays.
+- [weclapp Calendar API](https://apis.io/apis/weclapp/weclapp-calendar-api/) — The calendar API from weclapp, for calendar.
+- [weclapp Calendar Event API](https://apis.io/apis/weclapp/weclapp-calendarevent-api/) — The calendarEvent API from weclapp, for calendarevent.
+- [weclapp Campaign API](https://apis.io/apis/weclapp/weclapp-campaign-api/) — The campaign API from weclapp, for campaign.
+- [weclapp Campaign Participant API](https://apis.io/apis/weclapp/weclapp-campaignparticipant-api/) — The campaignParticipant API from weclapp, for campaignparticipant.
+- [weclapp Cash Account API](https://apis.io/apis/weclapp/weclapp-cashaccount-api/) — The cashAccount API from weclapp, for cashaccount.
+- [weclapp Cash Account Sheet API](https://apis.io/apis/weclapp/weclapp-cashaccountsheet-api/) — The cashAccountSheet API from weclapp, for cashaccountsheet.
+- [weclapp Cash Account Transaction API](https://apis.io/apis/weclapp/weclapp-cashaccounttransaction-api/) — The cashAccountTransaction API from weclapp, for cashaccounttransaction.
+- [weclapp Comment API](https://apis.io/apis/weclapp/weclapp-comment-api/) — The comment API from weclapp, for comment.
+- [weclapp Commercial Language API](https://apis.io/apis/weclapp/weclapp-commerciallanguage-api/) — The commercialLanguage API from weclapp, for commerciallanguage.
+- [weclapp Company Size API](https://apis.io/apis/weclapp/weclapp-companysize-api/) — The companySize API from weclapp, for companysize.
+- [weclapp Contract API](https://apis.io/apis/weclapp/weclapp-contract-api/) — The contract API from weclapp, for contract.
+- [weclapp Contract Authorization Unit API](https://apis.io/apis/weclapp/weclapp-contractauthorizationunit-api/) — The contractAuthorizationUnit API from weclapp, for contractauthorizationunit.
+- [weclapp Contract Billing Group API](https://apis.io/apis/weclapp/weclapp-contractbillinggroup-api/) — The contractBillingGroup API from weclapp, for contractbillinggroup.
+- [weclapp Contract Termination Reason API](https://apis.io/apis/weclapp/weclapp-contractterminationreason-api/) — The contractTerminationReason API from weclapp, for contractterminationreason.
+- [weclapp Contract Type API](https://apis.io/apis/weclapp/weclapp-contracttype-api/) — The contractType API from weclapp, for contracttype.
+- [weclapp Cost Center API](https://apis.io/apis/weclapp/weclapp-costcenter-api/) — The costCenter API from weclapp, for costcenter.
+- [weclapp Cost Center Group API](https://apis.io/apis/weclapp/weclapp-costcentergroup-api/) — The costCenterGroup API from weclapp, for costcentergroup.
+- [weclapp Cost Type API](https://apis.io/apis/weclapp/weclapp-costtype-api/) — The costType API from weclapp, for costtype.
+- [weclapp CRM Call Category API](https://apis.io/apis/weclapp/weclapp-crmcallcategory-api/) — The crmCallCategory API from weclapp, for crmcallcategory.
+- [weclapp CRM Event API](https://apis.io/apis/weclapp/weclapp-crmevent-api/) — The crmEvent API from weclapp, for crmevent.
+- [weclapp CRM Event Category API](https://apis.io/apis/weclapp/weclapp-crmeventcategory-api/) — The crmEventCategory API from weclapp, for crmeventcategory.
+- [weclapp Currency API](https://apis.io/apis/weclapp/weclapp-currency-api/) — The currency API from weclapp, for currency.
+- [weclapp Custom Attribute Definition API](https://apis.io/apis/weclapp/weclapp-customattributedefinition-api/) — # Endpoint managing custom attribute definitions ## Note about the `entities` and `legacyEntities` properties The `legacyEntities` property lists types of…
+- [weclapp Customer Category API](https://apis.io/apis/weclapp/weclapp-customercategory-api/) — The customerCategory API from weclapp, for customercategory.
+- [weclapp Customer Lead Loss Reason API](https://apis.io/apis/weclapp/weclapp-customerleadlossreason-api/) — The customerLeadLossReason API from weclapp, for customerleadlossreason.
+- [weclapp Customer Topic API](https://apis.io/apis/weclapp/weclapp-customertopic-api/) — The customerTopic API from weclapp, for customertopic.
+- [weclapp Customs Tariff Number API](https://apis.io/apis/weclapp/weclapp-customstariffnumber-api/) — The customsTariffNumber API from weclapp, for customstariffnumber.
+- [weclapp Document API](https://apis.io/apis/weclapp/weclapp-document-api/) — The document API from weclapp, for document.
+- [weclapp Employee API](https://apis.io/apis/weclapp/weclapp-employee-api/) — The employee API from weclapp, for employee.
+- [weclapp External Connection API](https://apis.io/apis/weclapp/weclapp-externalconnection-api/) — The externalConnection API from weclapp, for externalconnection.
+- [weclapp Financial Year API](https://apis.io/apis/weclapp/weclapp-financialyear-api/) — The financialYear API from weclapp, for financialyear.
+- [weclapp Fulfillment Provider API](https://apis.io/apis/weclapp/weclapp-fulfillmentprovider-api/) — The fulfillmentProvider API from weclapp, for fulfillmentprovider.
+- [weclapp Helpdesk Customer Portal API](https://apis.io/apis/weclapp/weclapp-helpdeskcustomerportal-api/) — The helpdeskCustomerPortal API from weclapp, for helpdeskcustomerportal.
+- [weclapp Incoming Goods API](https://apis.io/apis/weclapp/weclapp-incominggoods-api/) — The incomingGoods API from weclapp, for incominggoods.
+- [weclapp Internal Transport Reference API](https://apis.io/apis/weclapp/weclapp-internaltransportreference-api/) — The internalTransportReference API from weclapp, for internaltransportreference.
+- [weclapp Inventory API](https://apis.io/apis/weclapp/weclapp-inventory-api/) — # Endpoint managing inventories ## Creating an inventory You can create an inventory directly via `POST` on this endpoint, but there is also the additional…
+- [weclapp Inventory Group API](https://apis.io/apis/weclapp/weclapp-inventorygroup-api/) — The inventoryGroup API from weclapp, for inventorygroup.
+- [weclapp Inventory Item API](https://apis.io/apis/weclapp/weclapp-inventoryitem-api/) — The inventoryItem API from weclapp, for inventoryitem.
+- [weclapp Inventory Transport Reference API](https://apis.io/apis/weclapp/weclapp-inventorytransportreference-api/) — The inventoryTransportReference API from weclapp, for inventorytransportreference.
+- [weclapp Job API](https://apis.io/apis/weclapp/weclapp-job-api/) — The job API from weclapp, for job.
+- [weclapp Lead Rating API](https://apis.io/apis/weclapp/weclapp-leadrating-api/) — The leadRating API from weclapp, for leadrating.
+- [weclapp Lead Source API](https://apis.io/apis/weclapp/weclapp-leadsource-api/) — The leadSource API from weclapp, for leadsource.
+- [weclapp Ledger Account API](https://apis.io/apis/weclapp/weclapp-ledgeraccount-api/) — The ledgerAccount API from weclapp, for ledgeraccount.
+- [weclapp Legal Form API](https://apis.io/apis/weclapp/weclapp-legalform-api/) — The legalForm API from weclapp, for legalform.
+- [weclapp Loading Equipment Identifier API](https://apis.io/apis/weclapp/weclapp-loadingequipmentidentifier-api/) — The loadingEquipmentIdentifier API from weclapp, for loadingequipmentidentifier.
+- [weclapp Mail Template API](https://apis.io/apis/weclapp/weclapp-mailtemplate-api/) — The mailTemplate API from weclapp, for mailtemplate.
+- [weclapp Manufacturer API](https://apis.io/apis/weclapp/weclapp-manufacturer-api/) — The manufacturer API from weclapp, for manufacturer.
+- [weclapp Meta API](https://apis.io/apis/weclapp/weclapp-meta-api/) — The meta API from weclapp, for meta.
+- [weclapp Notification API](https://apis.io/apis/weclapp/weclapp-notification-api/) — The notification API from weclapp, for notification.
+- [weclapp Number Range API](https://apis.io/apis/weclapp/weclapp-numberrange-api/) — The numberRange API from weclapp, for numberrange.
+- [weclapp Number Range Value API](https://apis.io/apis/weclapp/weclapp-numberrangevalue-api/) — The numberRangeValue API from weclapp, for numberrangevalue.
+- [weclapp Opportunity API](https://apis.io/apis/weclapp/weclapp-opportunity-api/) — The opportunity API from weclapp, for opportunity.
+- [weclapp Opportunity Topic API](https://apis.io/apis/weclapp/weclapp-opportunitytopic-api/) — The opportunityTopic API from weclapp, for opportunitytopic.
+- [weclapp Opportunity Win Loss Reason API](https://apis.io/apis/weclapp/weclapp-opportunitywinlossreason-api/) — The opportunityWinLossReason API from weclapp, for opportunitywinlossreason.
+- [weclapp Party API](https://apis.io/apis/weclapp/weclapp-party-api/) — The party API from weclapp, for party.
+- [weclapp Party Rating API](https://apis.io/apis/weclapp/weclapp-partyrating-api/) — The partyRating API from weclapp, for partyrating.
+- [weclapp Payment Run API](https://apis.io/apis/weclapp/weclapp-paymentrun-api/) — The paymentRun API from weclapp, for paymentrun.
+- [weclapp Payment Run Item API](https://apis.io/apis/weclapp/weclapp-paymentrunitem-api/) — The paymentRunItem API from weclapp, for paymentrunitem.
+- [weclapp Performance Record API](https://apis.io/apis/weclapp/weclapp-performancerecord-api/) — The performanceRecord API from weclapp, for performancerecord.
+- [weclapp Personal Accounting Code API](https://apis.io/apis/weclapp/weclapp-personalaccountingcode-api/) — The personalAccountingCode API from weclapp, for personalaccountingcode.
+- [weclapp Person Department API](https://apis.io/apis/weclapp/weclapp-persondepartment-api/) — The personDepartment API from weclapp, for persondepartment.
+- [weclapp Person Role API](https://apis.io/apis/weclapp/weclapp-personrole-api/) — The personRole API from weclapp, for personrole.
+- [weclapp Pick API](https://apis.io/apis/weclapp/weclapp-pick-api/) — The pick API from weclapp, for pick.
+- [weclapp Pick Check Reason API](https://apis.io/apis/weclapp/weclapp-pickcheckreason-api/) — The pickCheckReason API from weclapp, for pickcheckreason.
+- [weclapp Place Of Service API](https://apis.io/apis/weclapp/weclapp-placeofservice-api/) — The placeOfService API from weclapp, for placeofservice.
+- [weclapp Price Calculation Parameter API](https://apis.io/apis/weclapp/weclapp-pricecalculationparameter-api/) — The priceCalculationParameter API from weclapp, for pricecalculationparameter.
+- [weclapp Production Order API](https://apis.io/apis/weclapp/weclapp-productionorder-api/) — The productionOrder API from weclapp, for productionorder.
+- [weclapp Production Work Schedule API](https://apis.io/apis/weclapp/weclapp-productionworkschedule-api/) — The productionWorkSchedule API from weclapp, for productionworkschedule.
+- [weclapp Production Work Schedule Assignment API](https://apis.io/apis/weclapp/weclapp-productionworkscheduleassignment-api/) — The productionWorkScheduleAssignment API from weclapp, for productionworkscheduleassignment.
+- [weclapp Project Order Status Page API](https://apis.io/apis/weclapp/weclapp-projectorderstatuspage-api/) — The projectOrderStatusPage API from weclapp, for projectorderstatuspage.
+- [weclapp Property Translation API](https://apis.io/apis/weclapp/weclapp-propertytranslation-api/) — The propertyTranslation API from weclapp, for propertytranslation.
+- [weclapp Purchase Invoice API](https://apis.io/apis/weclapp/weclapp-purchaseinvoice-api/) — The purchaseInvoice API from weclapp, for purchaseinvoice.
+- [weclapp Purchase Open Item API](https://apis.io/apis/weclapp/weclapp-purchaseopenitem-api/) — The purchaseOpenItem API from weclapp, for purchaseopenitem.
+- [weclapp Purchase Order Request API](https://apis.io/apis/weclapp/weclapp-purchaseorderrequest-api/) — The purchaseOrderRequest API from weclapp, for purchaseorderrequest.
+- [weclapp Purchase Requisition API](https://apis.io/apis/weclapp/weclapp-purchaserequisition-api/) — The purchaseRequisition API from weclapp, for purchaserequisition.
+- [weclapp Rebate API](https://apis.io/apis/weclapp/weclapp-rebate-api/) — The rebate API from weclapp, for rebate.
+- [weclapp Record Emailing Rule API](https://apis.io/apis/weclapp/weclapp-recordemailingrule-api/) — The recordEmailingRule API from weclapp, for recordemailingrule.
+- [weclapp Region API](https://apis.io/apis/weclapp/weclapp-region-api/) — The region API from weclapp, for region.
+- [weclapp Reminder API](https://apis.io/apis/weclapp/weclapp-reminder-api/) — The reminder API from weclapp, for reminder.
+- [weclapp Remote Print Job API](https://apis.io/apis/weclapp/weclapp-remoteprintjob-api/) — The remotePrintJob API from weclapp, for remoteprintjob.
+- [weclapp Sales Channel API](https://apis.io/apis/weclapp/weclapp-saleschannel-api/) — The salesChannel API from weclapp, for saleschannel.
+- [weclapp Sales Channel Accounting Data API](https://apis.io/apis/weclapp/weclapp-saleschannelaccountingdata-api/) — The salesChannelAccountingData API from weclapp, for saleschannelaccountingdata.
+- [weclapp Sales Invoice API](https://apis.io/apis/weclapp/weclapp-salesinvoice-api/) — The salesInvoice API from weclapp, for salesinvoice.
+- [weclapp Sales Open Item API](https://apis.io/apis/weclapp/weclapp-salesopenitem-api/) — The salesOpenItem API from weclapp, for salesopenitem.
+- [weclapp Sales Order API](https://apis.io/apis/weclapp/weclapp-salesorder-api/) — The salesOrder API from weclapp, for salesorder.
+- [weclapp Sales Stage API](https://apis.io/apis/weclapp/weclapp-salesstage-api/) — The salesStage API from weclapp, for salesstage.
+- [weclapp Sales Team API](https://apis.io/apis/weclapp/weclapp-salesteam-api/) — The salesTeam API from weclapp, for salesteam.
+- [weclapp Sector API](https://apis.io/apis/weclapp/weclapp-sector-api/) — The sector API from weclapp, for sector.
+- [weclapp Sepa Direct Debit Mandate API](https://apis.io/apis/weclapp/weclapp-sepadirectdebitmandate-api/) — The sepaDirectDebitMandate API from weclapp, for sepadirectdebitmandate.
+- [weclapp Serial Number API](https://apis.io/apis/weclapp/weclapp-serialnumber-api/) — The serialNumber API from weclapp, for serialnumber.
+- [weclapp Service Quota API](https://apis.io/apis/weclapp/weclapp-servicequota-api/) — The serviceQuota API from weclapp, for servicequota.
+- [weclapp Shelf API](https://apis.io/apis/weclapp/weclapp-shelf-api/) — The shelf API from weclapp, for shelf.
+- [weclapp Shipment Method API](https://apis.io/apis/weclapp/weclapp-shipmentmethod-api/) — The shipmentMethod API from weclapp, for shipmentmethod.
+- [weclapp Shipment Return Assessment API](https://apis.io/apis/weclapp/weclapp-shipmentreturnassessment-api/) — The shipmentReturnAssessment API from weclapp, for shipmentreturnassessment.
+- [weclapp Shipment Return Error API](https://apis.io/apis/weclapp/weclapp-shipmentreturnerror-api/) — The shipmentReturnError API from weclapp, for shipmentreturnerror.
+- [weclapp Shipment Return Reason API](https://apis.io/apis/weclapp/weclapp-shipmentreturnreason-api/) — The shipmentReturnReason API from weclapp, for shipmentreturnreason.
+- [weclapp Shipment Return Rectification API](https://apis.io/apis/weclapp/weclapp-shipmentreturnrectification-api/) — The shipmentReturnRectification API from weclapp, for shipmentreturnrectification.
+- [weclapp Shipping Carrier API](https://apis.io/apis/weclapp/weclapp-shippingcarrier-api/) — The shippingCarrier API from weclapp, for shippingcarrier.
+- [weclapp Storage Location API](https://apis.io/apis/weclapp/weclapp-storagelocation-api/) — The storageLocation API from weclapp, for storagelocation.
+- [weclapp Storage Place API](https://apis.io/apis/weclapp/weclapp-storageplace-api/) — The storagePlace API from weclapp, for storageplace.
+- [weclapp Storage Place Blocking Reason API](https://apis.io/apis/weclapp/weclapp-storageplaceblockingreason-api/) — The storagePlaceBlockingReason API from weclapp, for storageplaceblockingreason.
+- [weclapp Storage Place Size API](https://apis.io/apis/weclapp/weclapp-storageplacesize-api/) — The storagePlaceSize API from weclapp, for storageplacesize.
+- [weclapp System API](https://apis.io/apis/weclapp/weclapp-system-api/) — The system API from weclapp, for system.
+- [weclapp Tag API](https://apis.io/apis/weclapp/weclapp-tag-api/) — The tag API from weclapp, for tag.
+- [weclapp Task API](https://apis.io/apis/weclapp/weclapp-task-api/) — The task API from weclapp, for task.
+- [weclapp Task List API](https://apis.io/apis/weclapp/weclapp-tasklist-api/) — The taskList API from weclapp, for tasklist.
+- [weclapp Task Template API](https://apis.io/apis/weclapp/weclapp-tasktemplate-api/) — The taskTemplate API from weclapp, for tasktemplate.
+- [weclapp Tax API](https://apis.io/apis/weclapp/weclapp-tax-api/) — The tax API from weclapp, for tax.
+- [weclapp Tax Determination Rule API](https://apis.io/apis/weclapp/weclapp-taxdeterminationrule-api/) — The taxDeterminationRule API from weclapp, for taxdeterminationrule.
+- [weclapp Term Of Payment API](https://apis.io/apis/weclapp/weclapp-termofpayment-api/) — The termOfPayment API from weclapp, for termofpayment.
+- [weclapp Ticket API](https://apis.io/apis/weclapp/weclapp-ticket-api/) — The ticket API from weclapp, for ticket.
+- [weclapp Ticket Assignment Rule API](https://apis.io/apis/weclapp/weclapp-ticketassignmentrule-api/) — The ticketAssignmentRule API from weclapp, for ticketassignmentrule.
+- [weclapp Ticket Category API](https://apis.io/apis/weclapp/weclapp-ticketcategory-api/) — The ticketCategory API from weclapp, for ticketcategory.
+- [weclapp Ticket Channel API](https://apis.io/apis/weclapp/weclapp-ticketchannel-api/) — The ticketChannel API from weclapp, for ticketchannel.
+- [weclapp Ticket Faq API](https://apis.io/apis/weclapp/weclapp-ticketfaq-api/) — The ticketFaq API from weclapp, for ticketfaq.
+- [weclapp Ticket Pooling Group API](https://apis.io/apis/weclapp/weclapp-ticketpoolinggroup-api/) — The ticketPoolingGroup API from weclapp, for ticketpoolinggroup.
+- [weclapp Ticket Priority API](https://apis.io/apis/weclapp/weclapp-ticketpriority-api/) — The ticketPriority API from weclapp, for ticketpriority.
+- [weclapp Ticket Service Level Agreement API](https://apis.io/apis/weclapp/weclapp-ticketservicelevelagreement-api/) — The ticketServiceLevelAgreement API from weclapp, for ticketservicelevelagreement.
+- [weclapp Ticket Status API](https://apis.io/apis/weclapp/weclapp-ticketstatus-api/) — The ticketStatus API from weclapp, for ticketstatus.
+- [weclapp Ticket Type API](https://apis.io/apis/weclapp/weclapp-tickettype-api/) — The ticketType API from weclapp, for tickettype.
+- [weclapp Time Record API](https://apis.io/apis/weclapp/weclapp-timerecord-api/) — The timeRecord API from weclapp, for timerecord.
+- [weclapp Title API](https://apis.io/apis/weclapp/weclapp-title-api/) — The title API from weclapp, for title.
+- [weclapp Translation API](https://apis.io/apis/weclapp/weclapp-translation-api/) — The translation API from weclapp, for translation.
+- [weclapp Transportation Order API](https://apis.io/apis/weclapp/weclapp-transportationorder-api/) — The transportationOrder API from weclapp, for transportationorder.
+- [weclapp Unit API](https://apis.io/apis/weclapp/weclapp-unit-api/) — The unit API from weclapp, for unit.
+- [weclapp User API](https://apis.io/apis/weclapp/weclapp-user-api/) — # Endpoint managing application users This endpoint provides access to application users. ## Property semantics - `superUser`: Reserved for automated…
+- [weclapp Variant Article API](https://apis.io/apis/weclapp/weclapp-variantarticle-api/) — The variantArticle API from weclapp, for variantarticle.
+- [weclapp Variant Article Attribute API](https://apis.io/apis/weclapp/weclapp-variantarticleattribute-api/) — The variantArticleAttribute API from weclapp, for variantarticleattribute.
+- [weclapp Variant Article Variant API](https://apis.io/apis/weclapp/weclapp-variantarticlevariant-api/) — The variantArticleVariant API from weclapp, for variantarticlevariant.
+- [weclapp Warehouse API](https://apis.io/apis/weclapp/weclapp-warehouse-api/) — The warehouse API from weclapp, for warehouse.
+- [weclapp Warehouse Stock API](https://apis.io/apis/weclapp/weclapp-warehousestock-api/) — The warehouseStock API from weclapp, for warehousestock.
+- [weclapp Warehouse Stock Movement API](https://apis.io/apis/weclapp/weclapp-warehousestockmovement-api/) — The warehouseStockMovement API from weclapp, for warehousestockmovement.
+- [weclapp Webhook API](https://apis.io/apis/weclapp/weclapp-webhook-api/) — The webhook API from weclapp, for webhook.
+- [weclapp Weclapp Os API](https://apis.io/apis/weclapp/weclapp-weclappos-api/) — The weclappOs API from weclapp, for weclappos.
+- [weclapp Working Time Rule API](https://apis.io/apis/weclapp/weclapp-workingtimerule-api/) — The workingTimeRule API from weclapp, for workingtimerule.
+- [weclapp Work Schedule Profile API](https://apis.io/apis/weclapp/weclapp-workscheduleprofile-api/) — The workScheduleProfile API from weclapp, for workscheduleprofile.
+- [weclapp Payment Method API](https://apis.io/apis/weclapp/weclapp-payment-method-api/) — The Payment Method API from weclapp, for payment method.
+- [weclapp User Role API](https://apis.io/apis/weclapp/weclapp-user-role-api/) — The User Role API from weclapp, for user role.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Weclapp Webhooks](https://apis.io/asyncapis/weclapp/weclapp-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Weclapp Agentic Access](https://apis.io/agentic-access/weclapp/weclapp-agentic-access/)
+- [weclapp Agentic Access](https://apis.io/agentic-access/weclapp/weclapp-agentic-access/)
+
+#### JSON Schema (19)
+
+The data models the API reads and writes.
+
+- [Article](https://apis.io/schemas/weclapp/weclapp-article/)
+- [ArticleList](https://apis.io/schemas/weclapp/weclapp-article-list/)
+- [CountResult](https://apis.io/schemas/weclapp/weclapp-count-result/)
+- [Customer](https://apis.io/schemas/weclapp/weclapp-customer/)
+- [CustomerList](https://apis.io/schemas/weclapp/weclapp-customer-list/)
+- [opportunity](https://apis.io/schemas/weclapp/weclapp-opportunity/)
+- [party](https://apis.io/schemas/weclapp/weclapp-party/)
+- [PurchaseOrder](https://apis.io/schemas/weclapp/weclapp-purchase-order/)
+- [PurchaseOrderList](https://apis.io/schemas/weclapp/weclapp-purchase-order-list/)
+- [Quotation](https://apis.io/schemas/weclapp/weclapp-quotation/)
+- [QuotationList](https://apis.io/schemas/weclapp/weclapp-quotation-list/)
+- [SalesInvoice](https://apis.io/schemas/weclapp/weclapp-sales-invoice/)
+- [SalesInvoiceList](https://apis.io/schemas/weclapp/weclapp-sales-invoice-list/)
+- [SalesOrder](https://apis.io/schemas/weclapp/weclapp-sales-order/)
+- [SalesOrderList](https://apis.io/schemas/weclapp/weclapp-sales-order-list/)
+- [Shipment](https://apis.io/schemas/weclapp/weclapp-shipment/)
+- [ShipmentList](https://apis.io/schemas/weclapp/weclapp-shipment-list/)
+- [warehouseStock](https://apis.io/schemas/weclapp/weclapp-warehouse-stock/)
+- [warehouseStockMovement](https://apis.io/schemas/weclapp/weclapp-warehouse-stock-movement/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Weclapp Context](https://apis.io/jsonld/weclapp/weclapp-context/)
 
 #### Collections (8)
 
@@ -105,31 +300,37 @@ Postman and Open Collection request collections.
 - [weclapp REST Article Sales Order API](https://apis.io/collections/weclapp/open-weclapp-sales-order-api/)
 - [weclapp REST Article Shipment API](https://apis.io/collections/weclapp/open-weclapp-shipment-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [weclapp API Rules](https://apis.io/rules/weclapp/weclapp-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Weclapp Authentication](https://apis.io/security/weclapp/weclapp-authentication/)
-- [Weclapp Domain Security](https://apis.io/security/weclapp/weclapp-domain-security/)
+- [weclapp Authentication](https://apis.io/security/weclapp/weclapp-authentication/)
+- [weclapp Domain Security](https://apis.io/security/weclapp/weclapp-domain-security/)
 
 #### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Weclapp Plans Pricing](https://apis.io/plans/weclapp/weclapp-plans-pricing/)
-- [Weclapp Price Estimates](https://apis.io/plans/weclapp/weclapp-price-estimates/)
+- [weclapp Plans Pricing](https://apis.io/plans/weclapp/weclapp-plans-pricing/)
+- [weclapp Price Estimates](https://apis.io/plans/weclapp/weclapp-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Weclapp Rate Limits](https://apis.io/rate-limits/weclapp/weclapp-rate-limits/)
+- [weclapp Rate Limits](https://apis.io/rate-limits/weclapp/weclapp-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Weclapp Finops](https://apis.io/finops/weclapp/weclapp-finops/)
+- [weclapp Finops](https://apis.io/finops/weclapp/weclapp-finops/)
 
 ## Where to find this API
 
@@ -138,22 +339,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.weclapp.com/)
 - [Documentation](https://www.weclapp.com/api/)
 - [Pricing](https://www.weclapp.com/en/pricing/)
+- [Changelog](https://doc.weclapp.com/changelog/)
 - [Blog](https://www.weclapp.com/de/blog/)
+- [Privacy policy](https://www.weclapp.com/de/datenschutz/)
+- [GitHub](https://github.com/weclapp)
 
 ## API Evangelist rating
 
-**Kin Score 32.8** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 33.0** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 47.6 |
-| Contract governance | 0.0 |
-| Operational transparency | 5.3 |
+| Contract quality | 51.8 |
+| Contract governance | 13.6 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 42.1 |
+| Access clarity | 34.0 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 24.7** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -163,7 +367,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -176,8 +380,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/weclapp/](https://apis.io/providers/weclapp/).
 
